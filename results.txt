@@ -1,0 +1,38 @@
+Finite Square Well
+n=1: E = 0.134 eV
+	P_inside = 0.9972
+	P_outside = 0.0028
+n=2: E = 0.534 eV
+	P_inside = 0.9885
+	P_outside = 0.0115
+n=3: E = 1.196 eV
+	P_inside = 0.9723
+	P_outside = 0.0277
+n=4: E = 2.107 eV
+	P_inside = 0.9448
+	P_outside = 0.0552
+n=5: E = 3.242 eV
+	P_inside = 0.8947
+	P_outside = 0.1053
+n=6: E = 4.523 eV
+	P_inside = 0.7622
+	P_outside = 0.2378
+Inverted Guassian Well
+n=1: E = 0.422 eV
+	P_inside = 0.9993
+	P_outside = 0.0007
+n=2: E = 1.237 eV
+	P_inside = 0.9883
+	P_outside = 0.0117
+n=3: E = 1.990 eV
+	P_inside = 0.9215
+	P_outside = 0.0785
+n=4: E = 2.679 eV
+	P_inside = 0.7245
+	P_outside = 0.2755
+n=5: E = 3.304 eV
+	P_inside = 0.4563
+	P_outside = 0.5437
+n=6: E = 3.874 eV
+	P_inside = 0.3507
+	P_outside = 0.6493
